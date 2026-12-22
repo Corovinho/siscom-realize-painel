@@ -4,7 +4,11 @@ import { cookies } from "next/headers";
 const COOKIE_NAME = "siscom_session";
 
 function getAppPassword(): string {
-  return (process.env.APP_PASSWORD || "realize2026").trim();
+  const pwd = process.env.APP_PASSWORD?.trim();
+  if (!pwd) {
+    throw new Error("Variável APP_PASSWORD não configurada.");
+  }
+  return pwd;
 }
 
 function getSecret(): string {
