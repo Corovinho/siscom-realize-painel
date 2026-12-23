@@ -740,7 +740,8 @@ export default function DashboardClient() {
                 <thead className="bg-slate-50 border-b border-slate-200 text-xs text-slate-500">
                   <tr>
                     <th className="px-4 py-3">Nº</th>
-                    <th className="px-4 py-3">Data</th>
+                    <th className="px-4 py-3">Entrada</th>
+                    <th className="px-4 py-3">Entrega</th>
                     <th className="px-4 py-3">Cliente</th>
                     <th className="px-4 py-3 hidden md:table-cell">Situação</th>
                     <th className="px-4 py-3 hidden lg:table-cell">Técnico</th>
@@ -763,6 +764,9 @@ export default function DashboardClient() {
                       </td>
                       <td className="px-4 py-3 text-slate-600 whitespace-nowrap">
                         {fmtDate(o.data_entrada)}
+                      </td>
+                      <td className="px-4 py-3 font-medium text-blue-700 whitespace-nowrap">
+                        {fmtDate(o.data_entrega)}
                       </td>
                       <td className="px-4 py-3">
                         <div className="font-medium text-slate-900">
